@@ -107,5 +107,10 @@ int main() {
 
 	PrintFormattedResults(totalAttempts, elapsedMSeconds, finalPassword, success);
 
+	// --- Prevent Auto-Close ---
+	std::cout << "\nPress Enter to exit...";
+	std::string dummy;
+	std::getline(std::cin, dummy);
+
 	return 0;
 }
